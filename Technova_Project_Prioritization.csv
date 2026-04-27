@@ -1,0 +1,16 @@
+ID,Project,Cost_M,ROI_Perc,Risk,Strategic_Alignment,Urgency,Total_Score,Rank
+P15,eCommerce Platform,2.5,26,Medium,High,High,4.41,1
+P7,LATAM Expansion,5.0,30,High,High,High,4.39,2
+P8,Logistics Cost Reduction,2.0,18,Low,High,High,4.27,3
+P3,Factory Automation,6.0,15,Medium,High,High,3.94,4
+P9,Predictive Maintenance (AI),3.0,28,High,High,Medium,3.9,5
+P12,Cybersecurity Upgrade,2.0,14,Medium,High,High,3.9,5
+P1,ERP Implementation,8.0,18,High,High,High,3.87,7
+P2,Global CRM,3.0,22,Medium,High,Medium,3.84,8
+P10,New IoT Product,7.0,35,High,High,Low,3.8,9
+P4,Customer Mobile App,1.5,25,Low,Medium,High,3.77,10
+P5,Cloud Migration,4.0,20,High,High,Medium,3.56,11
+P11,Internal Process Improvement,1.0,10,Low,Medium,Medium,2.73,12
+P13,Digital Training Program,0.8,8,Low,Medium,Medium,2.64,13
+P6,BI Dashboard,1.0,12,Low,Medium,Low,2.41,14
+P14,HR Automation Tool,1.2,11,Low,Low,Low,1.57,15
